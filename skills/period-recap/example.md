@@ -14,28 +14,36 @@ flowchart LR
 ```
 
 ## Input
-> "Recap Tuesday for our community book club prep."
-> Planned: (1) Mail reminder to members, (2) Reserve library room, (3) Print 15 discussion sheets.
-> Actuals: Reminder email sent; library booking confirmation on calendar; printing still unchecked. Bonus: picked up tea bags for the meeting.
+> "Recap Tuesday for our book club prep. It was a normal day."
+>
+> **Planned:** (1) mail the reminder, (2) reserve the library room, (3) print 15 discussion sheets.
+>
+> **Task list:** the reminder is ticked. The room and the printing are not.
+>
+> **Calendar:** "Library room booked."
+>
+> **Tuesday's note:** "Also bought tea for the meeting."
 
 ## Output
 
-| Planned | Status | Evidence |
-| --- | --- | --- |
-| Mail reminder to members | Done | Sent at 10:15 AM |
-| Reserve library room | Done | Calendar confirmation: Room B, 7:00 PM |
-| Print 15 discussion sheets | Open | Unchecked in task list |
+| Planned | Actual |
+| --- | --- |
+| Mail the reminder | Done (ticked) |
+| Reserve the library room | Looks done (from the calendar only) |
+| Print 15 discussion sheets | Not ticked |
+
+**Highlight:** you also bought tea for the meeting.
 
 **Diff**
-- Finished both external-dependency tasks (reminder + room booking) on time.
-- Added unscheduled prep: bought tea bags for the meeting.
-- Printing slipped and still needs 10 minutes before Thursday.
+- The reminder went out, and the room looks booked.
+- The printing is still open.
+- The tea wasn't planned.
 
 **Proposed cleanup**
-- **Close:** Mail reminder (sent 10:15 AM), Reserve library room (Room B confirmed).
-- **Carry over:** Print 15 discussion sheets (move to tomorrow).
+- **Close:** mail the reminder (ticked in the task list); reserve the library room (booking is on the calendar).
+- **Carry over:** print 15 discussion sheets, with the "today" tag cleared.
 
-Did printing happen off-tracker, and is this okay to save and roll over? *(Optional: any one-line takeaway?)*
+Is the room really booked, and did the printing happen? If you like, add one takeaway. Then say yes and I'll save this and roll over; nothing changes before that.
 
 ## It's working if
 Closing a day takes under two minutes, completed tasks never linger open for weeks, and off days stay completely guilt-free.

@@ -3,7 +3,7 @@
 - [README.md](README.md) — plain index of files in this repository.
 - [skill-template.md](skill-template.md) — six-part skill template, five-part example template, and ship checklist.
 - [schema/skill.schema.json](schema/skill.schema.json) — JSON Schema defining a skill's required parts and limits.
-- [schema/validate.py](schema/validate.py) — plain Python script that validates every skill and example against the schema.
+- [schema/validate.py](schema/validate.py) — plain Python script that checks the shape of every skill and example against the schema. It checks shape only: a pass does not mean an example is right.
 - [skills/break-it-down/SKILL.md](skills/break-it-down/SKILL.md) — turn a batch of open decisions into one recommendation-first question at a time.
 - [skills/break-it-down/example.md](skills/break-it-down/example.md) — hiking club website example for `break-it-down`.
 - [skills/browser-click/SKILL.md](skills/browser-click/SKILL.md) — approval-gated browser UI clicks by visible label with API/screenshot verification.

@@ -13,29 +13,45 @@ flowchart LR
 ```
 
 ## Input
-> Run `/retro` on our neighborhood bakery's **Fall Street Fair Booth** project (goal: sell 200 pastry boxes and collect 50 newsletter signups; actual: sold 200 boxes by 1 p.m., collected 18 signups).
+> `/retro https://example.org/projects/fair-booth` · **Save in:** `retros/` · **Today:** 2026-10-18
+>
+> **On the project page:** Why: "Meet new customers." Done when: "Sell 200 pastry boxes and collect 50 newsletter signups." Closing summary: "Sold 200 boxes. Collected 18 signups."
+>
+> **The owner's answers, one at a time:**
+> 1. "Yes, that was the plan."
+> 2. "We sold out early, which felt great, but hardly anyone stopped to sign up."
+> 3. "The signup sheet was behind the register, so nobody saw it."
+> 4. "Packing the boxes the night before."
+>
+> **One change:** "Put the signup sheet on the pickup table." The owner tags it a guardrail. Draft task: `https://example.org/tasks/signup-sheet`
 
 ## Output
+Saved to `retros/fair-booth/fair-booth-retro.md`:
+
 ```markdown
-# Retro: Fall Street Fair Booth
+# Retro: Fair Booth
+- **Project:** https://example.org/projects/fair-booth
 - **Date:** 2026-10-18
-- **Facts:** Goal was 200 pastry boxes + 50 newsletter signups. Actual: 200 boxes sold by 1 p.m.; 18 signups recorded.
+- **Facts** ([project page](https://example.org/projects/fair-booth)): sold 200 of 200 pastry boxes; collected 18 of 50 newsletter signups.
 
 ## 1. What was supposed to happen?
-"Confirmed — 200 boxes and 50 newsletter signups."
+Recorded: "Meet new customers." "Sell 200 pastry boxes and collect 50 newsletter signups."
+Answer: "Yes, that was the plan."
 
 ## 2. What actually happened?
-"We sold out two hours early, which felt great, but the line moved so fast nobody had time to type their email on our tablet."
+Recorded: "Sold 200 boxes. Collected 18 signups."
+Answer: "We sold out early, which felt great, but hardly anyone stopped to sign up."
 
 ## 3. Why was there a difference?
-"The tablet sat behind the register instead of on a side stand, and I was too busy bagging boxes to mention it."
+Answer: "The signup sheet was behind the register, so nobody saw it."
 
-## 4. What to keep?
-"Pre-boxing mixed assortments of four — cut checkout time in half."
+## 4. What should we keep?
+Answer: "Packing the boxes the night before."
 
-## One Change
-- **Tag:** better chances
-- **Change:** Put a printed QR signup sign on a separate table beside the pickup area so customers can scan while waiting.
+## One change
+- **Tag:** guardrail
+- **Change:** "Put the signup sheet on the pickup table."
+- **Follow-up:** https://example.org/tasks/signup-sheet
 ```
 
 ## It's working if

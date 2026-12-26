@@ -15,19 +15,21 @@ flowchart LR
 ```
 
 ## Input
-> Add to my glossary: "Trail tax — the hidden setup and teardown minutes around a short hike that make a 40-minute loop actually eat two hours of your morning."
+> **File:** `glossary.md` (no "Trail tax" entry yet) · **Today:** 2026-10-14
+>
+> Add to my glossary: "Trail tax: the packing, driving and cleanup time that makes a 40-minute hike take two hours."
 
 ## Output
 
-Saved to `glossary.md` (partial overlap with an existing business-accounting concept):
-
 ```markdown
 ## Trail tax
-- **My definition:** The hidden setup and teardown minutes around a short hike that make a 40-minute loop actually eat two hours of your morning.
+- **My definition:** The packing, driving and cleanup time that makes a 40-minute hike take two hours.
 - **Source:** [Wikipedia: Overhead (business)](https://en.wikipedia.org/wiki/Overhead_(business))
-- **Overlap:** Partly covered — "overhead" captures fixed preparation costs in general; "trail tax" applies the idea specifically to short outdoor outings.
+- **Overlap:** Partial. The article is about the ongoing costs of running a business that can't easily be tied to one product; trail tax is time, not money, and it belongs to one hike.
 - **Added:** 2026-10-14
 ```
+
+Saved "Trail tax" to `glossary.md`: partial overlap with overhead, the closest idea I found.
 
 ## It's working if
 Your personal glossary grows cleanly over months without duplicating well-known textbook concepts under new names, and genuinely fresh ideas stand out as essay seeds.

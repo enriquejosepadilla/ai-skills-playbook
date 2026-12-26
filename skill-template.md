@@ -60,7 +60,7 @@ flowchart LR
 
 ## Ship checklist
 
-- [ ] `SKILL.md` is under 500 words (`wc -w`), has all six parts in order (header + Goal, Input, Steps, Output, Constraints), zero HTML comments, and zero regular expressions.
+- [ ] `SKILL.md` is 500 words or fewer (`wc -w`), has all six parts in order (header + Goal, Input, Steps, Output, Constraints), zero HTML comments, and zero regular expressions.
 - [ ] `name` uses only lowercase letters, numbers, and hyphens, and matches the folder name `skills/<name>/`.
 - [ ] `description` starts with `"Use when "` and includes `"Not for "`, stating only triggers and non-triggers (never summarizing the steps).
 - [ ] Standalone by default: names no other skill unless it is an explicit multi-skill workflow or two-skill composition (and lists required skills/models up front in `Input`).

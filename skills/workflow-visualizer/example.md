@@ -16,21 +16,45 @@ flowchart LR
 ```
 
 ## Input
-> Visualize our bakery's **Weekly Wholesale Invoicing** workflow from `schedules.json` (runs Sundays 6 p.m.), `scripts/build_invoices.py`, and `docs/invoicing-sop.md` (owner approves email preview before sending).
+> Draw our bakery's **wholesale invoicing** workflow. Save it in `exports/wholesale-invoicing/`.
+> - `schedule.json` line 4: every Sunday at 6 p.m., start `draft_invoices.py`.
+> - `draft_invoices.py` line 12: save the draft invoices.
+> - `invoicing.md` line 8: the owner checks the drafts.
+> - `invoicing.md` line 9: if approved, the `send-invoices` skill sends them.
+> - `invoicing.md` line 10: if not approved, draft them again.
 
 ## Output
-Generated in `exports/wholesale-invoicing/`:
-- `wholesale-invoicing.html` & `wholesale-invoicing.png` (header badge: `1 no-skill step`, checked clean at 700 px wide)
+Saved in `exports/wholesale-invoicing/`:
+- `wholesale-invoicing.png` (header: `2 no skill steps`)
+- `wholesale-invoicing.html`
 - `wholesale-invoicing-notes.md`:
 
-| Element | Kind | Skill / Gap | Source |
+| Box | Shape | Tag | Source |
 | --- | --- | --- | --- |
-| Sunday 6 p.m. schedule | Trigger | `no skill` | `schedules.json:L4` |
-| Generate draft PDFs | Step | `build_invoices.py` | `scripts/build_invoices.py:L12` |
-| Owner preview gate | Wait | `publish-checklist` | `docs/invoicing-sop.md:L18` |
-| Send approved invoices | Output | `publish-checklist` | `docs/invoicing-sop.md:L24` |
+| Sunday, 6 p.m. | Trigger | not a step | `schedule.json:4` |
+| Draft invoices | Step | `no skill` | `draft_invoices.py:12` |
+| Owner checks drafts | Decision | `no skill` | `invoicing.md:8` |
+| Send invoices | Step | `skill: send-invoices` | `invoicing.md:9` |
 
-**Audit:** 5/5 checks passed (all arrows labeled, all nodes cited, 0 orphans, 1 `no skill` step matched, legible at 700 px).
+Each arrow carries the tag of the step it leads to.
+
+| Arrow | Label | Source |
+| --- | --- | --- |
+| Sunday, 6 p.m. -> Draft invoices | weekly start · `no skill` | `schedule.json:4` |
+| Draft invoices -> Owner checks drafts | draft invoices · `no skill` | `invoicing.md:8` |
+| Owner checks drafts -> Send invoices | approved · `skill: send-invoices` | `invoicing.md:9` |
+| Owner checks drafts -> Draft invoices | not approved · `no skill` | `invoicing.md:10` |
+
+**No skill (2):** Draft invoices, Owner checks drafts.
+
+**Not documented:** what happens if the Sunday run or the sending fails.
+
+**Audit: 5/5 passed**
+1. All 4 arrows have a label and a tag.
+2. All 4 boxes and 4 arrows have a source line.
+3. No box is disconnected.
+4. The header, diagram and notes all say 2 `no skill` steps.
+5. The PNG is readable at 700 px wide.
 
 ## It's working if
 Hidden manual handoffs, missing failure branches, and un-skilled steps jump off the page before an automation breaks in production.

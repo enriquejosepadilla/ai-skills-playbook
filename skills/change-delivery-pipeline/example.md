@@ -20,7 +20,7 @@ flowchart LR
 
 ## Output
 - **Step 2:** Confirmed Why ("Catch silent flour/butter price hikes before weekly baking margins disappear"). Prior art: plain Python script beats third-party ERP SaaS.
-- **Step 3:** Approved `spec-v1.md` (Light mode, 0-token precheck upgrade accepted, 2 scope cuts applied, claims verified `PASS`).
+- **Step 3:** Approved `spec-v1.md` (Light mode, upgrade accepted to check prices with a local script before any AI runs, 2 scope cuts applied, claims verified `PASS`).
 - **Step 4:** Model A implemented `check_prices.py` + unit tests; Model B reviewed commit `a1b2c3d` (0 merge blockers; 1 edge case logged for renamed SKUs).
 - **Step 5:** Double zero-context `/verify` on Model A and Model B -> both `PASS` (4/4 criteria, 3/3 claims).
 - **Elapsed time:** 18 min · **Judge exits:** none needed · **Deliverable:** PR `#14` ready to merge.

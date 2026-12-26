@@ -7,26 +7,29 @@ When an autonomous agent stalls on a mid-run question or gets conflicting review
 ```mermaid
 flowchart LR
     A["Read contract and items blind"] --> B{"Type 1-4: Why, Check, Safety, Human-Only?"}
-    B -->|Yes| C["Flag row as NEEDS HUMAN with quote"]
+    B -->|Yes| C["Escalate: each side in one line plus a pick"]
     B -->|No| D["Settle as how: apply contract or pick simplest"]
     C --> E["Emit table and EXIT: NEEDS HUMAN"]
     D --> F["Emit table and EXIT: PROCEED, APPROVE, or REPEAT"]
 ```
 
 ## Input
-> **Mode:** Question-gate
-> **Contract Why:** Let book club members browse past club picks online with zero monthly hosting cost.
-> **Acceptance checks:** Static HTML page; lists title, author, and month read; no member emails published.
-> **Open questions from builder:**
-> 1. "Should I format the book list with a `<table>` or CSS grid cards?"
-> 2. "Can I add a 'Suggest a book' form that emails the organizer via a $10/month mail API?"
+> **Mode:** question-gate
+>
+> **Why:** Book club members can browse past picks online at no monthly cost.
+>
+> **Acceptance checks:** (1) one static HTML page; (2) lists title, author and month read.
+>
+> **Open questions from the builder:**
+> 1. "Should the book list be a table or a grid of cards? The cards need an extra stylesheet."
+> 2. "Should I add a form so members can suggest books? The mail service costs $10 a month."
 
 ## Output
 
 | Question | Ruling |
 | --- | --- |
-| 1. `<table>` vs. CSS grid cards? | `how` — Pick `<table>`: simpler markup, fewer CSS rules, meets every check. |
-| 2. Add a "Suggest a book" form using a $10/month mail API? | Type 1 (Why) & Type 4 (Human-Only / money) — Contract Why requires "zero monthly hosting cost" and adds scope outside the contract. |
+| 1. Table or cards? | A how. Use the table: it meets both checks with one file fewer. |
+| 2. Add a suggestion form? | Needs the human: type 1 (it changes "no monthly cost") and type 4 (money). **For:** members can suggest books. **Against:** it costs $10 a month. **My pick:** leave it out. |
 
 `EXIT: NEEDS HUMAN`
 

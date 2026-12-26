@@ -16,26 +16,44 @@ flowchart LR
 ```
 
 ## Input
-> **Lens:** `investor` (local small-business loan officer)
-> **Draft excerpt:** "Maple Street Bakery doubled revenue every quarter this year with zero customer churn and our new espresso bar will add $120k next year."
-> **Primary source:** `accounting/2026-quarterly.csv` (Q1 $42,000; Q2 $58,000; Q3 $64,000).
+> **Lens:** `custom` (a bank loan officer)
+>
+> **Purpose:** support a loan request by showing how revenue is growing.
+>
+> **Draft:** "Maple Street Bakery doubled revenue every quarter this year with zero customer churn."
+>
+> **Source:** `revenue-2026.csv`: Q1 $42,000 (row 1), Q2 $58,000 (row 2), Q3 $64,000 (row 3).
+>
+> **Clock:** 2026-10-14, started 10:00, finished 10:06.
 
 ## Output
-**Status:** `PASS` (after 1 revision pass) · **Elapsed:** 6 min
+**Status:** `PASS` · **Elapsed:** 6 min
 
-**Verified Preview:**
-> "Maple Street Bakery grew quarterly revenue 52% from Q1 ($42,000) to Q3 ($64,000) in 2026, with Q2 at $58,000. We plan to add an espresso counter and will share a separate costed forecast once equipment quotes are finalized."
+**Final preview (not sent):**
+> "Maple Street Bakery's quarterly revenue grew 52% in 2026, from $42,000 in Q1 to $64,000 in Q3."
 
 **Claims Ledger**
 
 | # | Claim | Mark | Evidence |
 | --- | --- | --- | --- |
-| 1 | Q1 2026 revenue was $42,000 | PASS | `accounting/2026-quarterly.csv` row 1 |
-| 2 | Q2 2026 revenue was $58,000 | PASS | `accounting/2026-quarterly.csv` row 2 |
-| 3 | Q3 2026 revenue was $64,000 | PASS | `accounting/2026-quarterly.csv` row 3 |
-| 4 | Q1 to Q3 growth was 52% | PASS | Computed from rows 1 and 3 (`(64,000 - 42,000) / 42,000 = 52.4%`) |
+| 1 | Q1 2026 revenue was $42,000 | PASS | `revenue-2026.csv` row 1 |
+| 2 | Q3 2026 revenue was $64,000 | PASS | `revenue-2026.csv` row 3 |
+| 3 | That is 52% growth | PASS | (64,000 - 42,000) / 42,000 = 52.4% |
 
-*(Unbacked claims — "doubled every quarter", "zero customer churn", and "$120k next year" — were cut instead of guessed.)*
+**Cut from the draft:** "doubled revenue every quarter" (the file shows otherwise) and "zero customer churn" (no source).
+
+**Verifier's reply, unchanged:**
+
+```markdown
+| # | Criterion, then claim (quoted) | Mark | Evidence |
+| --- | --- | --- | --- |
+| 1 | "$42,000 in Q1" | PASS | `revenue-2026.csv` row 1 |
+| 2 | "$64,000 in Q3" | PASS | `revenue-2026.csv` row 3 |
+| 3 | "grew 52% in 2026" | PASS | (64,000 - 42,000) / 42,000 = 52.4% |
+Not graded: none
+VERDICT: PASS
+Proof: Verified 2026-10-14: claims 3/3 true. Evidence: `revenue-2026.csv`
+```
 
 ## It's working if
 External memos read plainly, survive hard follow-up questions, and never embarrass you with an accidental exaggeration.

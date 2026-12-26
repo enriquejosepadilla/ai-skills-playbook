@@ -15,22 +15,24 @@ flowchart LR
 ```
 
 ## Input
-> "Honestly wiped out today. My shoulders are sore from hauling mulch bags at the community garden, and I snapped at my neighbor over the shed keys. I know we were both rushing to beat the rain, I just still feel bad about my tone."
+> **Journal:** `journal/` (private) · **Now:** 2026-10-14 20:15
+>
+> "I'm wiped out. My shoulders are sore from hauling mulch at the community garden, and I snapped at my friend Sam over the shed keys. We were both rushing to beat the rain. I still feel bad about my tone."
 
 ## Output
 
-Saved to `journal/2026/10/2026-10-14.md` (read back confirmed):
+That sounds like a hard day. I saved this to `journal/2026/10/2026-10-14.md` and read it back to check:
 
 ```markdown
 ## 2026-10-14 20:15
-- **Feeling:** "wiped out" and feeling bad about tone
-- **Weighing on me:** snapped at [someone] over the shed keys
-- **Body:** "shoulders are sore" after hauling mulch bags at the community garden
-- **Head:** both were rushing to beat the rain
-- **Heart:** still feeling bad about how it came out
+- **Feeling:** "wiped out"
+- **Weighing on me:** "I snapped at my [friend] over the shed keys"
+- **Body:** sore shoulders from hauling mulch at the community garden
+- **Head:** "We were both rushing to beat the rain"
+- **Heart:** "I still feel bad about my tone"
 ```
 
-That sounds like a long day on your feet. Would sending a quick note tomorrow feel helpful, or is it enough to just rest tonight?
+What's sitting with you most right now?
 
 ## It's working if
 Notes stay private and low-pressure, other people's details are anonymized automatically, and transient write errors never drop an entry.

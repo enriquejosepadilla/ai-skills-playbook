@@ -14,23 +14,30 @@ flowchart LR
 ```
 
 ## Input
-> Pasted 1,400-word article explaining how one small bakery cut leftover waste in half while keeping daily revenue steady by trimming Tuesday loaves from eleven varieties down to four core bestsellers. Active project: Maple Street Bakery weekday baking schedule.
+> **Project:** Maple Street Bakery's weekday baking schedule.
+>
+> **Pasted:** a full 1,400-word article by the owner of a corner bakery. It says:
+> - They used to bake eleven kinds of bread every Tuesday. Guessing how many of each would sell was hard, so a lot went to waste.
+> - They cut Tuesdays to their four best sellers. Tuesday waste fell by half, and Tuesday sales held steady.
+> - "Baking fewer kinds can cut waste without losing sales. We've only tried it in our own shop."
 
 ## Output
 
-**What** Cutting weekday variety to a few core loaves can reduce unsold bakery waste while keeping daily revenue steady.
-**Why** Fewer dough batches simplify forecasting and keep shelves stocked with bestsellers instead of slow-moving specialty items.
-**Example** One corner bakery trimmed Tuesday offerings from eleven loaves to four and cut leftover waste by half.
+**What** Baking fewer kinds of bread can cut waste without losing sales.
+
+**Why** With fewer kinds, there is less guessing about how many of each will sell.
+
+**Example** One bakery cut Tuesdays from eleven kinds to its four best sellers; waste fell by half and sales held steady.
 
 ```text
-11 weekday loaves -> hard forecast -> high waste
- 4 core loaves    -> clear demand  -> half waste
+Tuesday | Kinds | Waste
+Before  | 11    | usual
+After   | 4     | half
 ```
 
-**For you (added)** Pilot a four-loaf Tuesday menu at Maple Street Bakery for two weeks.
-**Grain of salt** Based on one shop's self-reported trial.
+**For you (added)** Try only your four best sellers one Tuesday at Maple Street Bakery.
 
-*(98 words total via `wc -w`, including labels and visual)*
+**Grain of salt** Tried in only one shop.
 
 ## It's working if
 Every summary fits on one screen without scrolling, never exaggerates what the source proved, and ends with one actionable idea.

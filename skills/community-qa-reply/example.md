@@ -15,19 +15,26 @@ flowchart LR
 ```
 
 ## Input
-> **Thread:** `https://example.org/community/t/402` · **Question ID:** `q-402`
-> **Question:** "Has anyone found a simple way to run ranked-choice voting for a small club without paying for SaaS?"
+> **Thread:** `https://example.org/community/t/402` · **Channel:** `tools` · **Question ID:** `q-402` (no earlier record)
+>
+> **Question:** "Has anyone found a simple way to run ranked-choice voting for a small club without paying for a service?"
+>
+> **Project index:** `book-club/tally.py`, finished. A small Python script that counts ranked-choice votes from a CSV file. Proof: it counted our book club's 12 ballots in October 2026.
+>
+> **The owner's style:** short and friendly.
+>
+> **Later, the owner replies** "yes". The live reply is `https://example.org/community/t/402#reply-19`.
 
 ## Output
 
-**Preview (awaiting owner reply):**
+**Preview:**
 - **Thread:** `https://example.org/community/t/402`
-- **Proven source (internal only — stripped from draft):** `book-club/tally.py` (used on 12 ballots, Oct 2026).
-- **Exact draft:**
-  > We hit the exact same thing in our neighborhood book club! We exported our free poll form to CSV and ran a tiny 50-line stdlib Python instant-runoff script that prints each elimination round and handles ties without guessing. Happy to share the snippet if helpful.
-- Reply `yes` to post, `skip`, an edit instruction, or your own replacement reply.
+- **Proof (for you only, not in the reply):** `book-club/tally.py` counted 12 ballots in October 2026.
+- **Draft:**
+  > Yes! For our book club I wrote a small Python script that counts ranked-choice votes from a CSV file. We used it for 12 ballots in October.
+- Reply `yes` to post it, or `skip`. You can also ask for a change or type your own reply.
 
-*(Owner replies `yes` -> agent reads thread (not yet posted) -> posts once -> re-reads thread to verify exact text -> returns live link `https://example.org/community/t/402#reply-19`.)*
+**After "yes", posted once and read back:** `https://example.org/community/t/402#reply-19`
 
 ## It's working if
 Community replies are genuinely helpful because they cite only real shipped work, never leak private workspace paths, and never double-post.

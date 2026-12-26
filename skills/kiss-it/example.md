@@ -17,35 +17,41 @@ flowchart LR
 ## Input
 
 **Mode 1 (spec before building):**
-> **Book Club RSVP Reminder Bot**
-> Goal: Email members 24 hours before our monthly neighborhood book club meeting.
-> Why: Members forget to RSVP and the host runs out of chairs.
-> Parts: (1) SQLite database for members, receipts, and retry queues; (2) 5-minute polling daemon; (3) admin web dashboard; (4) plain-text reminder email 24 hours before the meeting with an RSVP link.
+> **Book club reminder**
+>
+> Goal: Email members an RSVP link 24 hours before our monthly 7 p.m. meeting.
+>
+> Why: Members forget to RSVP, and the host runs out of chairs.
+>
+> Parts: (1) a database of members and meeting dates; (2) a program that checks the date every 5 minutes; (3) a web page for editing members; (4) the reminder email.
 
 **Mode 2 (repeated failure):**
-> Our date parser failed tests twice on handwritten dates like `"3rd Thu of Oct"` in `meetings.csv`. Proposed 3rd fix: a 120-line natural-language parser with fallback heuristics.
+> Our reminder can't go out until it reads the dates in `meetings.csv`. Handwritten dates like "3rd Thu of Oct" have now failed the tests twice. Proposed fix: a 120-line parser that guesses what people meant.
 
 ## Output
 
 **Mode 1**
 
-**Goal:** Email book club members 24 hours before each monthly meeting with an RSVP link.
-**Why:** Prevent forgotten RSVPs so the host knows how many chairs to set up.
+**Goal:** Email members an RSVP link 24 hours before each monthly 7 p.m. meeting.
+
+**Why:** Members forget to RSVP, and the host runs out of chairs.
 
 | Part | Delete / Reuse / Simplify / Add | Why |
 | --- | --- | --- |
-| SQLite database + retry queue | Simplify | A plain CSV of members and meeting dates in git covers 20 members with zero schema upkeep. |
-| 5-minute polling daemon | Reuse | One daily scheduled script checks tomorrow's date with no always-on process. |
-| Admin web dashboard | Delete | Editing `members.csv` directly meets the goal without building a UI. |
-| Reminder email 24 hours before meeting | Add | Core stated requirement. |
+| Database | Simplify | Two plain files, `members.csv` and `meetings.csv`, hold the same data. |
+| Check every 5 minutes | Reuse | The computer's own scheduler can run one check a day at 7 p.m. |
+| Web page for editing members | Delete | Not in the goal, and `members.csv` can be edited directly. |
+| Reminder email | Add | It is the goal. |
 
-**Simpler spec:** Keep `members.csv` and `meetings.csv` in git. Run one daily scheduled script that checks whether a meeting is tomorrow and sends one plain-text reminder email with the RSVP link.
+**Simpler spec:** Every day at 7 p.m., the scheduler runs one script. If `meetings.csv` has a meeting tomorrow, the script emails everyone in `members.csv` the RSVP link.
 
 **Mode 2**
 
 **Call:** `simplify`
-**Why:** Two failures on a core parser mean adding heuristics piles up brittle machinery instead of removing the failure class.
-**Next:** Require ISO `YYYY-MM-DD` dates in `meetings.csv`, parse with `datetime.date.fromisoformat`, and exit with a clear error naming any bad row.
+
+**Why:** Reading dates is a core blocker that failed twice, and a parser that guesses adds more to break.
+
+**Next:** Drop the parser. Require dates like `2026-10-15` in `meetings.csv`, and stop with an error that names any row that doesn't match.
 
 ## It's working if
 Specs shrink noticeably before anyone writes code, and bug fixes stop mutating into multi-layer retry and fallback machinery.

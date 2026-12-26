@@ -15,30 +15,37 @@ flowchart LR
 ```
 
 ## Input
-> "Help me build a 2-lesson plan to learn sourdough starter basics from scratch. I have baked yeast bread before, never kept a starter."
+> "Teach me to keep a sourdough starter alive and explain how it works. Save the plan in `sourdough/roadmap.md`."
+>
+> **Answers to the quick questions:** "I've baked bread with store-bought yeast. I've never kept a starter."
+>
+> **After seeing the two-lesson roadmap:** "Yes, go ahead."
 
 ## Output
+Saved to `sourdough/roadmap.md`:
+
 ```markdown
-# Roadmap: Sourdough Starter Basics
+# Roadmap: Sourdough Starter
 
 ## Goal
-Maintain a healthy sourdough starter and explain how wild yeast and lactic acid bacteria shape rise and flavor.
+Keep a sourdough starter alive and explain how it works.
 
 ## Known
-- **Known:** Basic commercial-yeast mixing and oven baking.
-- **Untested:** Wild-yeast feeding cycles, lactic acid bacteria balance, temperature effects.
+- **Known (skipped):** baking bread with store-bought yeast.
+- **Untested:** what lives in a starter, and how to feed one.
 
 ## Lessons
-1. **Now — Starter Ecology:** wild yeast vs. lactic acid bacteria. *After this you can:* explain what each microbe produces and why temperature shifts sourness.
-2. **Next — Feeding & Peak Timing:** flour ratios and fermentation cues. *After this you can:* feed a starter on schedule and tell when it is peak-active.
+1. **Now: what lives in a starter.** Yeast makes bread rise, and bacteria make it sour. *After this you can* explain what each one does.
+2. **Next: feeding a starter.** Regular flour and water keep it alive. *After this you can* feed a starter and tell when it's ready to bake with.
 
 ## Sources
-- [Wikipedia: Sourdough](https://en.wikipedia.org/wiki/Sourdough) (opened, readable)
-- [Wikipedia: Fermentation in food processing](https://en.wikipedia.org/wiki/Fermentation_in_food_processing) (opened, readable)
-- [Wikipedia: Lactic acid bacteria](https://en.wikipedia.org/wiki/Lactic_acid_bacteria) (opened, readable)
+All three opened and readable.
+- Video with captions: [The beneficial bacteria that make delicious food](https://www.youtube.com/watch?v=eksagPy5tmQ) (lesson 1)
+- Paper: [The diversity and function of sourdough starter microbiomes](https://pmc.ncbi.nlm.nih.gov/articles/PMC7837699/) (lesson 1)
+- Article: [Sourdough Starters](https://extension.sdstate.edu/sourdough-starters) (lesson 2)
 
 ## Progress
-*(Populated after each lesson.)*
+(empty until the first lesson)
 ```
 
 ## It's working if

@@ -15,7 +15,7 @@ Deliver verified system changes end-to-end with one approval gate, cross-model c
 - **Request:** the change description and type (`skill`, `workflow`, `automation`, or `rule`). Uncertain type? Confirm in Step 1.
 
 ## Steps
-Start a timer and run every step in order. Never skip steps, even when rushed. Select at least two distinct eligible models (A and B) for cross-checking; route ties or scope/how disputes to a fresh `/judge` session (escalate only on `NEEDS HUMAN`).
+Start a timer and run every step in order. Never skip steps. Select at least two distinct eligible models (A and B) for cross-checking; route ties or scope/how disputes to a fresh `/judge` session (escalate only on `NEEDS HUMAN`).
 
 1. **Refactor audit (existing pieces only).** Check the existing artifact against its template and carry every existing safety guard into Must-not-break criteria first.
 2. **Settle Why and check prior art.** Run `/ideate` to lock a confirmed Why Summary. Run `/what-am-i-missing` once (or reuse fresh findings) so existing tools inform Step 3.
@@ -25,7 +25,7 @@ Start a timer and run every step in order. Never skip steps, even when rushed. S
    - Both `PASS` -> ready to ship.
    - Both `FAIL` -> go to Step 6.
    - Split verdict -> send an anonymized verdict summary to fresh `/judge`; `REPEAT` -> Step 6. Unresolved `CAN'T VERIFY` -> stop and report. Never ship on one `PASS`.
-6. **Bounded retry loop.** Count each failed version (both verifiers together = one version). After failure 2, run `/kiss-it` Mode 2 to simplify instead of patching. Repeat Steps 4–5 with fresh checkers. After failure 5, run a `/multi-model-spin` across other available models for one final 6th attempt. Stop and report after failure 6.
+6. **Bounded retry loop.** Count each failed version (both verifiers together = one version). After failure 2, run `/kiss-it` Mode 2 to simplify instead of patching. Repeat Steps 4–5 with fresh checkers. After failure 5, run `/multi-model-spin` across other available models (with only two, two runs each) for one final 6th attempt. Stop and report after failure 6.
 
 ## Output
 Pull request link (or delivery receipt), elapsed time, judge exits, both verify proofs, and any edge cases logged.

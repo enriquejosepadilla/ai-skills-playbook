@@ -17,19 +17,25 @@ flowchart LR
 ```
 
 ## Input
-> **Approved Spec:** Build `book-club/ics_export.py` that converts `meetings.csv` into an `.ics` calendar file with UTC timestamps and 30-minute reminders.
-> **Exit Criteria:** (1) Valid RFC 5545 `.ics` output; (2) passes 4 unit tests including daylight-saving shift; (3) zero external packages.
+> **Approved spec:** `export.py` turns `meetings.csv` into a calendar file, `meetings.ics`.
+>
+> **Why:** Members can add every book club meeting to their calendar in one import.
+>
+> **Exit Criteria:** (1) each row becomes one event; (2) start times stay right when the clocks change.
+>
+> **Models:** A and B.
+>
+> **What the sessions send back (2026-10-14):**
+> - **Try 1:** A builds. B's `/verify` returns `FAIL` on criterion 2: the November meeting is one hour late.
+> - **Try 2:** B builds from that fail table and claims "both tests pass". A's `/verify` runs `test_export.py` and returns `PASS` on both criteria and the claim.
 
 ## Output
-- **Run 1 (Model A -> Verify on Model B):** `FAIL` — DST test failed on November fallback date.
-- **Run 2 (Model B -> Verify on Model A):** `PASS` — all 3 criteria and 2 factual claims verified.
-
-**Closing Receipt**
-- **What:** Added `book-club/ics_export.py` and test suite using Python `zoneinfo`.
-- **Why:** Let book club members subscribe to monthly dates with one calendar import.
-- **Risks:** None (local file generator only).
-- **Proof:** Verified 2026-10-14: meets contract, 3/3 PASS; claims 2/2 true. Evidence: `pytest` (4/4 passed), `ics_export.py` import inspection.
-- **Models:** Builder (Model A, Model B) · Verifier (Model B, Model A).
+**Closing receipt**
+- **What:** `export.py` turns `meetings.csv` into `meetings.ics`. It passed on try 2; on try 1 the November meeting was one hour late.
+- **Why:** Members can add every book club meeting to their calendar in one import.
+- **Risks:** none raised.
+- **Proof:** Verified 2026-10-14: meets contract, 2/2 PASS; claims 1/1 true. Evidence: `test_export.py`
+- **Models:** try 1 built by A, verified by B; try 2 built by B, verified by A.
 
 ## It's working if
 Multi-step builds self-correct failed verifications without pinging you, and never claim success until a different model proves every criterion.

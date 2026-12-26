@@ -24,11 +24,11 @@ Execute an approved spec by separating the coordinator, a fresh builder, a quest
    - `NEEDS HUMAN`: finish any unblocked work, ask the owner once with your pick, record the answer, and return to Step A.
 3. **Step C — Zero-Context Verification (`STATUS: DONE`).** Run fresh zero-context `/verify` on a **different model** than the builder, passing only contract, work, and evidence pointers.
    - `PASS`: report completion with the proof line.
-   - `FAIL`: increment `failures`. After failure 2, run `/kiss-it` Mode 2 to simplify rather than patch. After failure 5, run an internal `/multi-model-spin` across other available models for one recovery plan, build once more (6th try), and stop/escalate if the 6th fails. Otherwise rotate models and return to Step A with the fail table.
+   - `FAIL`: increment `failures`. After failure 2, run `/kiss-it` Mode 2 to simplify rather than patch. After failure 5, run `/multi-model-spin` across other available models (with only two, two runs each) for one recovery plan, build once more (6th try), and stop/escalate if it fails. Otherwise rotate models and return to Step A with the fail table.
    - `CAN'T VERIFY`: run fresh `/judge` (post-work mode) on a third session; follow `NEEDS HUMAN`, `APPROVE` (report unclosed), or `REPEAT` (counts as a failure).
 
 ## Output
-Closing receipt summarizing What, Why, any Risks, the verifier's `Proof:` line, and which models built and verified.
+Closing receipt: What, Why, any Risks, the verifier's `Proof:` line, and which models built and verified.
 
 ## Constraints
 - **Sequence only:** chain `/verify`, `/judge`, `/kiss-it`, and `/multi-model-spin` without copying their rules.

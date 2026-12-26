@@ -1,7 +1,7 @@
 # Example: /prioritize
 
 ## When to reach for it
-At the start of a busy day or week when five good projects compete for your attention and you need an honest rank order before time-blocking.
+At the start of a busy day or week when several good projects compete for your attention and you need an honest rank order before time-blocking.
 
 ## Flow
 ```mermaid
@@ -15,28 +15,31 @@ flowchart LR
 ```
 
 ## Input
-> "What should I work on today for our neighborhood bakery? Energy is high. Candidates: (1) finalize Friday wholesale bread quote for two cafes (deadline tonight); (2) redesign our pastry box sticker; (3) fix the broken online pre-order form; (4) research espresso machines for next year."
+> "What should I work on today for our neighborhood bakery? It's a work day and my energy is high. What matters most: keeping the bakery open, so the neighborhood has fresh bread.
+> 1. **Online pre-order form.** It's broken, so regulars can't order for the weekend. To do: find the checkout error.
+> 2. **Wholesale quote.** I promised it to two cafes by tonight, and their orders would cover the rent. To do: check the flour cost per loaf.
+> 3. **New pastry box sticker.** To do: pick two fonts."
 
 ## Output
 
-| Rank | Project | Why it matters | Next unblocked actions |
+| Rank | Project | Why it matters | Next actions |
 | --- | --- | --- | --- |
-| 1 | Fix broken online pre-order form | Unblocks weekend orders already coming in from regulars | Reproduce checkout error; fix tax calculation; run test order |
-| 2 | Finalize Friday wholesale quote | Protects recurring weekly revenue before tonight's cutoff | Confirm flour cost per loaf; draft 2-tier price sheet; prepare email preview |
-| 3 | Redesign pastry box sticker | Improves brand recall at weekend markets (no hard deadline) | Pick 2 font options; review printer proof |
-| 4 | Research espresso machines | Exploratory for next year; changes nothing today | `SPEC FIRST`: define budget and counter space |
+| 1 | Wholesale quote | Promised for tonight -> cafe orders cover the rent -> the bakery stays open | Check the flour cost per loaf |
+| 2 | Online pre-order form | Regulars can order for the weekend -> the neighborhood has fresh bread | Find the checkout error |
+| 3 | New pastry box sticker | `why unclear` | Pick two fonts |
 
-**Close-call lens ([Cost of delay](https://en.wikipedia.org/wiki/Cost_of_delay)):** Fixing the pre-order form beats the wholesale quote because every hour the form stays broken loses live weekend orders, while the quote only needs to go out before evening.
+**Closest call ([cost of delay](https://en.wikipedia.org/wiki/Cost_of_delay)):** the form has a real case for first, because regulars can't order until it works. The quote still wins: it's promised for tonight, and the rent keeps the bakery open.
 
 ```mermaid
 flowchart LR
-    P1["Fix checkout tax bug"] --> G1["Weekend pre-orders flow"]
-    P2["Draft 2-tier price sheet"] --> G2["Send wholesale quote before tonight"]
-    P3["Pick 2 sticker fonts"] --> G3["Approve printer proof"]
-    P4["SPEC FIRST: espresso budget"] --> G4["Next-year equipment decision"]
+    P1["Wholesale quote"] --> G1["Cafe orders that cover the rent"]
+    P2["Pre-order form"] --> G2["Weekend orders from regulars"]
+    P3["Box sticker"] --> G3["Why unclear"]
 ```
 
-Which picks are you taking today, and where is your waterline (default: top 2)?
+What is the new sticker for? If it helps keep the bakery open, it could move up.
+
+Which of these are you picking, and where is your waterline?
 
 ## It's working if
 Urgent-looking busywork drops below the waterline, and you start every day knowing both what matters most and what is explicitly okay to skip.

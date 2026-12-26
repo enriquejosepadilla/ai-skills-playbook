@@ -23,7 +23,7 @@ Deliver one independent, unanchored critique that tests logic and quality withou
    Split mixed sentences; treat ambiguous lines as facts.
 2. **Apply the matching lens (logic is always on):**
    - **essay:** `logic`, `argument`, `evidence`, `structure`, `voice`, `line-edit`, `fact-check` (`Where` = paragraph number).
-   - **plan / spec:** `minimal` (smallest cut, reuse), `clarity`, `risk` (irreversible/regression), `bias` (name bias + Wikipedia link + counterexample), `logic`, `fact-check` (`Where` = section heading).
+   - **plan / spec:** `minimal` (smallest cut, reuse), `clarity`, `risk` (irreversible/regression), `bias` (name the bias + counterexample), `logic`, `fact-check` (`Where` = section heading).
    - **code:** `logic`, `correctness`, `security`, `performance`, `maintainability`, `tests`, `fact-check` (`Where` = `file:line`; check plan alignment, architecture, and test quality).
    - **other:** `logic`, `fact-check`, plus 2 to 5 named types with the sharpest locator available.
 3. **Rank and cap findings.** Keep at most 10 findings ordered `high -> low` (`high` = misses goal or misleads; `medium` = clearly worse than needed; `low` = polish). Group all typos into one `line-edit` finding. Give a concrete `Fix` with at most one replacement sentence (for new paragraphs, say what it must do instead of writing it).

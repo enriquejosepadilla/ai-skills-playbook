@@ -14,23 +14,28 @@ flowchart LR
 ```
 
 ## Input
-> `/tldr https://example.org/videos/why-do-trail-runners-tape-heels`
+> `/tldr https://example.org/blog/tape-your-heels` · **Save in:** `exports/` · **Today:** 2026-10-14
+>
+> **What `/extract-media` saves (`status: complete`):** an article saying that damp socks rub the skin until it blisters, and that tape takes the rubbing instead. The author taped both heels before one 20-mile hike and got no blisters. It ends: "Tape your heels before you start, not once they hurt."
 
 ## Output
 
-**What** Pre-taping friction hotspots stops blisters before skin separates on long hikes.
-**Why** Blisters form from repeated shear force inside damp socks; smooth low-friction tape absorbs that shear before fluid pockets develop.
-**Example** Hikers who taped both heels at mile zero finished a 20-mile loop blister-free, while late taping after soreness failed.
+**What** Tape your heels before a hike, not once they hurt.
+
+**Why** Damp socks rub skin until it blisters; tape takes the rubbing instead.
+
+**Example** The author taped both heels before a 20-mile hike and got no blisters.
 
 ```text
-Friction + moisture -> skin shear -> blister
-Tape at mile 0      -> tape takes shear -> intact skin
+No tape: sock rubs skin -> blister
+Tape:    sock rubs tape -> no blister
 ```
 
-**For you (added)** Add pre-taping guidance to the Cedar Ridge Hiking Club gear checklist.
-**Grain of salt** Based on small trail-club trials rather than clinical studies.
+**For you (added)** No project context.
 
-Full transcript: `exports/extract-media/2026-10-14-video-why-do-trail-runners-tape-heels.md`
+**Grain of salt** Based on one hike by one person.
+
+Full transcript: `exports/2026-10-14-article-tape-your-heels.md`
 
 ## It's working if
 Clickbait titles turn into one blunt 12-word answer, broken or paywalled links fail loudly instead of hallucinating, and the full transcript is always one click away.
