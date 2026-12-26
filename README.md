@@ -61,7 +61,7 @@
 - [skills/teach/SKILL.md](skills/teach/SKILL.md) — source-grounded Socratic tutor with short turns and post-lesson fact-check.
 - [skills/teach/example.md](skills/teach/example.md) — sourdough starter-ecology example for `teach`.
 - [skills/tldr/SKILL.md](skills/tldr/SKILL.md) — two-skill pipeline turning one public link into a <100-word takeaway and transcript.
-- [skills/tldr/example.md](skills/tldr/example.md) — hiking blister-prevention video example for `tldr`.
+- [skills/tldr/example.md](skills/tldr/example.md) — hiking blister-prevention article example for `tldr`.
 - [skills/ux-metrics/SKILL.md](skills/ux-metrics/SKILL.md) — pre-analysis UX measurement planner with quant/qual split and action rule.
 - [skills/ux-metrics/example.md](skills/ux-metrics/example.md) — book club newsletter example for `ux-metrics`.
 - [skills/verify/SKILL.md](skills/verify/SKILL.md) — zero-context acceptance and factual-claims verifier.
