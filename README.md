@@ -1,0 +1,74 @@
+# Skills playbook
+
+- [README.md](README.md) — plain index of files in this repository.
+- [skill-template.md](skill-template.md) — six-part skill template, five-part example template, and ship checklist.
+- [schema/skill.schema.json](schema/skill.schema.json) — JSON Schema defining a skill's required parts and limits.
+- [schema/validate.py](schema/validate.py) — plain Python script that validates every skill and example against the schema.
+- [skills/break-it-down/SKILL.md](skills/break-it-down/SKILL.md) — turn a batch of open decisions into one recommendation-first question at a time.
+- [skills/break-it-down/example.md](skills/break-it-down/example.md) — hiking club website example for `break-it-down`.
+- [skills/browser-click/SKILL.md](skills/browser-click/SKILL.md) — approval-gated browser UI clicks by visible label with API/screenshot verification.
+- [skills/browser-click/example.md](skills/browser-click/example.md) — community garden calendar-settings example for `browser-click`.
+- [skills/can-we-do-this-better/SKILL.md](skills/can-we-do-this-better/SKILL.md) — pre-build leverage check proposing 1 to 3 step-change upgrades.
+- [skills/can-we-do-this-better/example.md](skills/can-we-do-this-better/example.md) — bakery inventory example for `can-we-do-this-better`.
+- [skills/change-delivery-pipeline/SKILL.md](skills/change-delivery-pipeline/SKILL.md) — end-to-end idea-to-verified-change engineering workflow.
+- [skills/change-delivery-pipeline/example.md](skills/change-delivery-pipeline/example.md) — bakery price-check automation example for `change-delivery-pipeline`.
+- [skills/chat-history-import/SKILL.md](skills/chat-history-import/SKILL.md) — two-layer ETL workflow turning raw chat exports into screened archives and headlines.
+- [skills/chat-history-import/example.md](skills/chat-history-import/example.md) — monthly chat-export import example for `chat-history-import`.
+- [skills/community-qa-reply/SKILL.md](skills/community-qa-reply/SKILL.md) — grounded, approval-gated, idempotent community Q&A responder.
+- [skills/community-qa-reply/example.md](skills/community-qa-reply/example.md) — book club voting-thread example for `community-qa-reply`.
+- [skills/daily-plan/SKILL.md](skills/daily-plan/SKILL.md) — human-centered daily time-blocking with essentials, caps, and preview gate.
+- [skills/daily-plan/example.md](skills/daily-plan/example.md) — bakery workday example for `daily-plan`.
+- [skills/essay-draft/SKILL.md](skills/essay-draft/SKILL.md) — unite-first essay drafter with explicit `[SLOT]` prompts for author stories.
+- [skills/essay-draft/example.md](skills/essay-draft/example.md) — book club essay example for `essay-draft`.
+- [skills/extract-media/SKILL.md](skills/extract-media/SKILL.md) — signed-out extractor turning one public link into clean Markdown with completeness checks.
+- [skills/extract-media/example.md](skills/extract-media/example.md) — sourdough article example for `extract-media`.
+- [skills/failure-threshold-alert/SKILL.md](skills/failure-threshold-alert/SKILL.md) — thresholded, sanitized, idempotent connection-failure alerting pattern.
+- [skills/failure-threshold-alert/example.md](skills/failure-threshold-alert/example.md) — bakery order-sync example for `failure-threshold-alert`.
+- [skills/file-layout/SKILL.md](skills/file-layout/SKILL.md) — decided workspace homes, daily log sharding, and safe path-move rules.
+- [skills/file-layout/example.md](skills/file-layout/example.md) — community garden sensor-log example for `file-layout`.
+- [skills/high-stakes-review/SKILL.md](skills/high-stakes-review/SKILL.md) — simplify, critique, and claim-verify pipeline for external deliverables.
+- [skills/high-stakes-review/example.md](skills/high-stakes-review/example.md) — bakery loan-memo example for `high-stakes-review`.
+- [skills/ideate/SKILL.md](skills/ideate/SKILL.md) — why-first discovery skill with priority guardrail and inversion check.
+- [skills/ideate/example.md](skills/ideate/example.md) — bakery loyalty-card example for `ideate`.
+- [skills/judge/SKILL.md](skills/judge/SKILL.md) — fresh read-only arbiter separating human-owned decisions from reversible hows.
+- [skills/judge/example.md](skills/judge/example.md) — book club website example for `judge`.
+- [skills/kiss-it/SKILL.md](skills/kiss-it/SKILL.md) — two-mode simplicity gate for specs and repeated failures.
+- [skills/kiss-it/example.md](skills/kiss-it/example.md) — book club reminder example for `kiss-it`.
+- [skills/lesson-plan/SKILL.md](skills/lesson-plan/SKILL.md) — prior-knowledge check, visual learning roadmap, and verified public source curation.
+- [skills/lesson-plan/example.md](skills/lesson-plan/example.md) — sourdough fermentation example for `lesson-plan`.
+- [skills/multi-model-spin/SKILL.md](skills/multi-model-spin/SKILL.md) — parallel multi-model drafting, blind cross-critique, and convergence.
+- [skills/multi-model-spin/example.md](skills/multi-model-spin/example.md) — trail-race offline check-in example for `multi-model-spin`.
+- [skills/period-recap/SKILL.md](skills/period-recap/SKILL.md) — non-judgmental planned-vs-actual closeout and rollover gate.
+- [skills/period-recap/example.md](skills/period-recap/example.md) — book club prep example for `period-recap`.
+- [skills/personal-glossary/SKILL.md](skills/personal-glossary/SKILL.md) — personal concept glossary anchored to verified Wikipedia articles.
+- [skills/personal-glossary/example.md](skills/personal-glossary/example.md) — hiking-trip concept example for `personal-glossary`.
+- [skills/prioritize/SKILL.md](skills/prioritize/SKILL.md) — why-driven top-4 prioritization with decision lenses and waterline.
+- [skills/prioritize/example.md](skills/prioritize/example.md) — bakery priorities example for `prioritize`.
+- [skills/publish-checklist/SKILL.md](skills/publish-checklist/SKILL.md) — single-preview, idempotent, live-verified multi-channel publishing checklist.
+- [skills/publish-checklist/example.md](skills/publish-checklist/example.md) — bakery autumn-menu announcement example for `publish-checklist`.
+- [skills/reflective-check-in/SKILL.md](skills/reflective-check-in/SKILL.md) — guilt-free, append-only private reflection journal with name redaction.
+- [skills/reflective-check-in/example.md](skills/reflective-check-in/example.md) — community garden reflection example for `reflective-check-in`.
+- [skills/retro/SKILL.md](skills/retro/SKILL.md) — four-question after-action review capturing at most one change.
+- [skills/retro/example.md](skills/retro/example.md) — street-fair bakery booth example for `retro`.
+- [skills/review/SKILL.md](skills/review/SKILL.md) — unanchored critic separating facts, logic, and opinions across lenses.
+- [skills/review/example.md](skills/review/example.md) — hiking club safety-memo example for `review`.
+- [skills/spec/SKILL.md](skills/spec/SKILL.md) — proportional specification writer scaled to stakes.
+- [skills/spec/example.md](skills/spec/example.md) — book club ranked-choice poll example for `spec`.
+- [skills/spec-execution-loop/SKILL.md](skills/spec-execution-loop/SKILL.md) — autonomous fresh-builder, blind-judge, different-model-verify loop.
+- [skills/spec-execution-loop/example.md](skills/spec-execution-loop/example.md) — book club calendar-export example for `spec-execution-loop`.
+- [skills/summarize/SKILL.md](skills/summarize/SKILL.md) — strictly under-100-word grounded summary with inline text visual.
+- [skills/summarize/example.md](skills/summarize/example.md) — bakery menu-waste article example for `summarize`.
+- [skills/teach/SKILL.md](skills/teach/SKILL.md) — source-grounded Socratic tutor with short turns and post-lesson fact-check.
+- [skills/teach/example.md](skills/teach/example.md) — sourdough starter-ecology example for `teach`.
+- [skills/tldr/SKILL.md](skills/tldr/SKILL.md) — two-skill pipeline turning one public link into a <100-word takeaway and transcript.
+- [skills/tldr/example.md](skills/tldr/example.md) — hiking blister-prevention video example for `tldr`.
+- [skills/ux-metrics/SKILL.md](skills/ux-metrics/SKILL.md) — pre-analysis UX measurement planner with quant/qual split and action rule.
+- [skills/ux-metrics/example.md](skills/ux-metrics/example.md) — book club newsletter example for `ux-metrics`.
+- [skills/verify/SKILL.md](skills/verify/SKILL.md) — zero-context acceptance and factual-claims verifier.
+- [skills/verify/example.md](skills/verify/example.md) — bakery fall-menu example for `verify`.
+- [skills/what-am-i-missing/SKILL.md](skills/what-am-i-missing/SKILL.md) — privacy-gated pre-planning research for Use, Buy, Borrow, or Build.
+- [skills/what-am-i-missing/example.md](skills/what-am-i-missing/example.md) — community garden tool-shed example for `what-am-i-missing`.
+- [skills/workflow-visualizer/SKILL.md](skills/workflow-visualizer/SKILL.md) — source-cited workflow audit diagrammer with gap counts and 5-point check.
+- [skills/workflow-visualizer/example.md](skills/workflow-visualizer/example.md) — bakery wholesale-invoicing example for `workflow-visualizer`.
+- [skills/writing-style-profile/SKILL.md](skills/writing-style-profile/SKILL.md) — meta-skill for building, applying, and updating a personal writing voice profile.
+- [skills/writing-style-profile/example.md](skills/writing-style-profile/example.md) — hiking club example for `writing-style-profile`.

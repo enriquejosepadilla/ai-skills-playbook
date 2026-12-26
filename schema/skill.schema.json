@@ -1,0 +1,111 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/skills-playbook/skill.schema.json",
+  "title": "Playbook Skill",
+  "description": "Structured representation of a six-part playbook SKILL.md and its paired five-part example.md.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "name",
+    "description",
+    "version",
+    "title",
+    "sections",
+    "word_count",
+    "has_html_comments",
+    "has_example",
+    "example_sections",
+    "has_mermaid_flow",
+    "flow_box_count",
+    "example_has_html_comments"
+  ],
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Lowercase hyphenated slug matching the folder name skills/<name>/.",
+      "minLength": 2,
+      "maxLength": 64
+    },
+    "description": {
+      "type": "string",
+      "description": "Trigger-only summary starting with 'Use when ' and including 'Not for '.",
+      "minLength": 20,
+      "maxLength": 1024
+    },
+    "version": {
+      "type": "string",
+      "description": "Semantic version string (major.minor.patch).",
+      "minLength": 5,
+      "maxLength": 24
+    },
+    "title": {
+      "type": "string",
+      "description": "Top-level heading naming the skill command and input-to-output transformation.",
+      "minLength": 4
+    },
+    "sections": {
+      "type": "object",
+      "description": "The five required level-2 sections in SKILL.md in fixed order.",
+      "additionalProperties": false,
+      "required": ["Goal", "Input", "Steps", "Output", "Constraints"],
+      "properties": {
+        "Goal": { "type": "string", "minLength": 1 },
+        "Input": { "type": "string", "minLength": 1 },
+        "Steps": { "type": "string", "minLength": 1 },
+        "Output": { "type": "string", "minLength": 1 },
+        "Constraints": { "type": "string", "minLength": 1 }
+      }
+    },
+    "word_count": {
+      "type": "integer",
+      "description": "Total whitespace-delimited word count of SKILL.md.",
+      "minimum": 1,
+      "maximum": 500
+    },
+    "has_html_comments": {
+      "type": "boolean",
+      "description": "Must be false; template comments must be removed from SKILL.md.",
+      "const": false
+    },
+    "has_example": {
+      "type": "boolean",
+      "description": "Must be true; a non-empty example.md must sit next to SKILL.md.",
+      "const": true
+    },
+    "example_sections": {
+      "type": "object",
+      "description": "The five required level-2 sections in example.md in fixed order.",
+      "additionalProperties": false,
+      "required": [
+        "When to reach for it",
+        "Flow",
+        "Input",
+        "Output",
+        "It's working if"
+      ],
+      "properties": {
+        "When to reach for it": { "type": "string", "minLength": 1 },
+        "Flow": { "type": "string", "minLength": 1 },
+        "Input": { "type": "string", "minLength": 1 },
+        "Output": { "type": "string", "minLength": 1 },
+        "It's working if": { "type": "string", "minLength": 1 }
+      }
+    },
+    "has_mermaid_flow": {
+      "type": "boolean",
+      "description": "Must be true; example.md Flow section contains a Mermaid flowchart block.",
+      "const": true
+    },
+    "flow_box_count": {
+      "type": "integer",
+      "description": "Count of distinct boxes (nodes) in the example.md Mermaid flowchart.",
+      "minimum": 4,
+      "maximum": 8
+    },
+    "example_has_html_comments": {
+      "type": "boolean",
+      "description": "Must be false; template comments must be removed from example.md.",
+      "const": false
+    }
+  }
+}
