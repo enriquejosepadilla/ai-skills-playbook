@@ -1,5 +1,7 @@
 # Example: /change-delivery-pipeline
 
+![Doodle of what change-delivery-pipeline does](doodle.png)
+
 ## When to reach for it
 When you are changing an important skill, automation, or shared rule and want rigorous spec checks, cross-model code review, and double verification without babysitting every step.
 

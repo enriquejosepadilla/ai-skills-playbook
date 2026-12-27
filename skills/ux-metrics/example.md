@@ -1,5 +1,7 @@
 # Example: /ux-metrics
 
+![Doodle of what ux-metrics does](doodle.png)
+
 ## When to reach for it
 Before writing a single line of analytics code or spinning up an LLM judge, so you measure only signals that will actually change a workflow or prompt.
 

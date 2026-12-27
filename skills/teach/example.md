@@ -1,5 +1,7 @@
 # Example: /teach
 
+![Doodle of what teach does](doodle.png)
+
 ## When to reach for it
 When you have a saved `roadmap.md` and want an active, bite-sized Socratic lesson instead of a wall of textbook lecture text.
 

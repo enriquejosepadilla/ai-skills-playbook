@@ -1,5 +1,7 @@
 # Example: /verify
 
+![Doodle of what verify does](doodle.png)
+
 ## When to reach for it
 Right before marking AI-produced work done, closing a task, or sharing a result whose counts or claims have not been checked by a fresh session.
 

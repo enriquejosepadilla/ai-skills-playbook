@@ -1,5 +1,7 @@
 # Example: /retro
 
+![Doodle of what retro does](doodle.png)
+
 ## When to reach for it
 Right after closing a multi-day project or event, while lessons are fresh and before moving on to the next thing.
 

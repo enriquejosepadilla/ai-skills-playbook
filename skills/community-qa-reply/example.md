@@ -1,5 +1,7 @@
 # Example: /community-qa-reply
 
+![Doodle of what community-qa-reply does](doodle.png)
+
 ## When to reach for it
 When you participate in a builder community or local forum and want an agent to draft helpful answers backed by things you actually built, without hallucinating or posting behind your back.
 

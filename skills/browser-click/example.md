@@ -1,5 +1,7 @@
 # Example: /browser-click
 
+![Doodle of what browser-click does](doodle.png)
+
 ## When to reach for it
 When an admin setting or board view has no API endpoint and an agent would otherwise tell you "open settings, click the gear icon, scroll down, and press Save."
 

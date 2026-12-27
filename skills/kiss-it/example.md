@@ -1,5 +1,7 @@
 # Example: /kiss-it
 
+![Doodle of what kiss-it does](doodle.png)
+
 ## When to reach for it
 When a draft spec looks heavier than the problem, or when a fix fails twice and you feel tempted to add another guard or retry layer.
 

@@ -1,5 +1,7 @@
 # Example: /extract-media
 
+![Doodle of what extract-media does](doodle.png)
+
 ## When to reach for it
 When you need a clean, timestamped, local Markdown copy of a public talk, podcast episode, or essay to read carefully or feed into another skill.
 

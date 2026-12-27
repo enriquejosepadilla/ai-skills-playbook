@@ -1,5 +1,7 @@
 # Example: /spec
 
+![Doodle of what spec does](doodle.png)
+
 ## When to reach for it
 Right after your What and Why are clear, to lock down inputs, outputs, and testable acceptance criteria before writing code or automating a workflow.
 

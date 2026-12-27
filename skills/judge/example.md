@@ -1,5 +1,7 @@
 # Example: /judge
 
+![Doodle of what judge does](doodle.png)
+
 ## When to reach for it
 When an autonomous agent stalls on a mid-run question or gets conflicting review notes and you want only real scope, safety, or why decisions escalated to you.
 

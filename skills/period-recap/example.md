@@ -1,5 +1,7 @@
 # Example: /period-recap
 
+![Doodle of what period-recap does](doodle.png)
+
 ## When to reach for it
 At the end of a workday or week to reconcile what actually got done, close finished tasks, and start tomorrow without stale leftovers.
 

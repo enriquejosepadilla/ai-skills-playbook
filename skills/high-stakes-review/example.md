@@ -1,5 +1,7 @@
 # Example: /high-stakes-review
 
+![Doodle of what high-stakes-review does](doodle.png)
+
 ## When to reach for it
 Before sending a pitch memo, grant proposal, partnership email, or legal summary where one exaggerated number or sloppy promise would cost credibility.
 

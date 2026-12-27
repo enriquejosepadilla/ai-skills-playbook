@@ -1,5 +1,7 @@
 # Example: /ideate
 
+![Doodle of what ideate does](doodle.png)
+
 ## When to reach for it
 When an exciting idea shows up and you want to verify why it matters before jumping into tools, designs, or building.
 

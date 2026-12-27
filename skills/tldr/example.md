@@ -1,5 +1,7 @@
 # Example: /tldr
 
+![Doodle of what tldr does](doodle.png)
+
 ## When to reach for it
 When someone drops a 45-minute podcast or video link and you want the real takeaway in 10 seconds plus a saved transcript you can inspect if it is worth digging deeper.
 

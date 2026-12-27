@@ -1,5 +1,7 @@
 # Example: /publish-checklist
 
+![Doodle of what publish-checklist does](doodle.png)
+
 ## When to reach for it
 When a finished newsletter essay, photo post, or announcement needs to go out to two or three public platforms and you want one clean approval check and zero double-posts.
 

@@ -1,5 +1,7 @@
 # Example: /daily-plan
 
+![Doodle of what daily-plan does](doodle.png)
+
 ## When to reach for it
 After picking your top 2 to 3 priorities for the day, to map them around fixed meetings and meals without overbooking yourself.
 

@@ -1,5 +1,7 @@
 # Example: /break-it-down
 
+![Doodle of what break-it-down does](doodle.png)
+
 ## When to reach for it
 After a long code review, spec check, or event checklist leaves 4 to 10 open questions and you want to settle them cleanly without decision fatigue.
 

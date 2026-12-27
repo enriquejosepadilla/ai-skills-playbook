@@ -1,5 +1,7 @@
 # Example: /personal-glossary
 
+![Doodle of what personal-glossary does](doodle.png)
+
 ## When to reach for it
 Whenever you coin or crystallize a mental model in your own words and want to check whether it already has a name in the wider world before saving it.
 

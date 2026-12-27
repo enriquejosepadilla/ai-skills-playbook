@@ -1,5 +1,7 @@
 # Example: /can-we-do-this-better
 
+![Doodle of what can-we-do-this-better does](doodle.png)
+
 ## When to reach for it
 Right after drafting a spec and before approving it, to catch architectural shortcuts that save huge upkeep or token cost.
 

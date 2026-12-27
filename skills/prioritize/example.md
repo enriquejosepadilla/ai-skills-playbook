@@ -1,5 +1,7 @@
 # Example: /prioritize
 
+![Doodle of what prioritize does](doodle.png)
+
 ## When to reach for it
 At the start of a busy day or week when several good projects compete for your attention and you need an honest rank order before time-blocking.
 

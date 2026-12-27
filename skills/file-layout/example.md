@@ -1,5 +1,7 @@
 # Example: /file-layout
 
+![Doodle of what file-layout does](doodle.png)
+
 ## When to reach for it
 When you are about to create a new log, export folder, or script directory and want a clean, durable tree instead of dumping files at the repo root.
 

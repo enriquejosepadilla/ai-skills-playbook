@@ -1,5 +1,7 @@
 # Example: /multi-model-spin
 
+![Doodle of what multi-model-spin does](doodle.png)
+
 ## When to reach for it
 When an architecture choice, tricky essay angle, or visual layout is important enough that one model's blind spot could cost you hours.
 

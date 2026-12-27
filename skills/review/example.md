@@ -1,5 +1,7 @@
 # Example: /review
 
+![Doodle of what review does](doodle.png)
+
 ## When to reach for it
 When you want an honest, independent second pair of eyes on a draft plan, essay, or pull request before revising or shipping.
 

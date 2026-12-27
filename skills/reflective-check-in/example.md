@@ -1,5 +1,7 @@
 # Example: /reflective-check-in
 
+![Doodle of what reflective-check-in does](doodle.png)
+
 ## When to reach for it
 At the end of a heavy or scattered day when you want to get feelings out of your head and saved cleanly without being graded, coached, or nagged about streaks.
 

@@ -1,5 +1,7 @@
 # Example: /failure-threshold-alert
 
+![Doodle of what failure-threshold-alert does](doodle.png)
+
 ## When to reach for it
 In scheduled agent jobs that depend on external APIs or connectors, so transient blips stay quiet while real broken credentials alert you exactly once.
 

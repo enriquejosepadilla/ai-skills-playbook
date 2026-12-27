@@ -1,5 +1,7 @@
 # Example: /spec-execution-loop
 
+![Doodle of what spec-execution-loop does](doodle.png)
+
 ## When to reach for it
 Once a spec is approved and you want an autonomous build-verify-fix loop that only interrupts you for genuine scope or safety calls.
 

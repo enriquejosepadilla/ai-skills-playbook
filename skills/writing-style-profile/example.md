@@ -1,5 +1,7 @@
 # Example: /writing-style-profile
 
+![Doodle of what writing-style-profile does](doodle.png)
+
 ## When to reach for it
 When you want an AI to draft emails, chats, or posts that match how you actually write—and to keep learning whenever you edit its drafts.
 

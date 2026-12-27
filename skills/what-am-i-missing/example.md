@@ -1,5 +1,7 @@
 # Example: /what-am-i-missing
 
+![Doodle of what what-am-i-missing does](doodle.png)
+
 ## When to reach for it
 Right before writing a spec for a new script, app, or workflow, to avoid rebuilding a solved problem from scratch.
 

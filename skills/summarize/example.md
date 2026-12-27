@@ -1,5 +1,7 @@
 # Example: /summarize
 
+![Doodle of what summarize does](doodle.png)
+
 ## When to reach for it
 When you have a long article, talk transcript, or meeting notes and want the core idea, proof, and one concrete takeaway in 20 seconds on a phone screen.
 

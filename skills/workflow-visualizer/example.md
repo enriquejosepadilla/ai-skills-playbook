@@ -1,5 +1,7 @@
 # Example: /workflow-visualizer
 
+![Doodle of what workflow-visualizer does](doodle.png)
+
 ## When to reach for it
 When an automated pipeline spans several scripts, schedules, and approvals and you want one source-backed diagram showing every failure path and missing skill.
 

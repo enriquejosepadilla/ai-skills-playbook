@@ -1,5 +1,7 @@
 # Example: /essay-draft
 
+![Doodle of what essay-draft does](doodle.png)
+
 ## When to reach for it
 When you have a clear thesis and supporting points for a blog post or newsletter and want a tight draft that never fabricates your personal stories or jokes.
 

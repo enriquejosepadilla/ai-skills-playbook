@@ -1,5 +1,7 @@
 # Example: /lesson-plan
 
+![Doodle of what lesson-plan does](doodle.png)
+
 ## When to reach for it
 When you want to learn a new skill or domain systematically and avoid wandering across random tutorials with unverified links.
 

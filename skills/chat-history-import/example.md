@@ -1,5 +1,7 @@
 # Example: /chat-history-import
 
+![Doodle of what chat-history-import does](doodle.png)
+
 ## When to reach for it
 When you export months of old AI chats or notes and want the handful of lasting ideas indexed cleanly without dumping 400 noisy transcripts into your daily workspace.
 
